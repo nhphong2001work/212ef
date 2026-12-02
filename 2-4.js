@@ -753,3 +753,185 @@ const block27Translation = [
 block27Translation.forEach(record);
 
 record(`It's packed with people, but again, just a fraction of the number who live here.`);
+
+const stage = {
+  platform: `As usual, a special platform has been constructed at the bottom of the stage for the families of the dead tributes.`,
+  threshFamily: `On Thresh's side, there's only an old woman with a hunched (bent forward) back and a tall, muscular girl I'm guessing is his sister.`,
+  rueFamily: `On Rue's ... I'm not prepared for Rue's family.`,
+  parents: `Her parents, whose faces are still fresh with sorrow.`
+};
+
+const rueSiblings = `彼女の5人の弟や妹は、彼女によく似ていた。`;
+const rueAppearance = `細い体つきと、明るく輝く茶色の目。`;
+
+const openingScene = [
+  `They form a flock (group of birds) of small dark birds.`,
+  `The applause dies out and the mayor gives the speech in our honor.`,
+  `Two little girls come up with tremendous bouquets of flowers.`,
+  `Peeta does his part of the scripted (prepared in advance) reply and then I find my lips moving to conclude it.`
+];
+
+const preparation = `幸い、母とPrimが何度も練習してくれたので、眠っていても言えるくらいだ。`;
+const personalNotes = `Peetaは自分の言葉をカードに書いていたが、それを取り出さなかった。`;
+
+const peetaSpeech = {
+  introduction: `Instead he speaks in his simple, winning style about Thresh and Rue making it to the final eight, about how they both kept me alive—thereby keeping him alive—and about how this is a debt we can never repay.`,
+  hesitation: `And then he hesitates before adding something that wasn't written on the card.`,
+  concern: `Maybe because he thought Effie might make him remove it.`,
+  promise: `“It can in no way replace your losses, but as a token of our thanks we'd like for each of the tributes' families from District Eleven to receive one month of our winnings every year for the duration (length of time) of our lives.”`
+};
+
+const audienceReaction = `人々は思わず、驚きの声やざわめきを上げた。`;
+const historicalContext = `Peetaがしたことには、これまで例がなかった。`;
+
+const questions = [
+  `I don't even know if it's legal.`,
+  `He probably doesn't know, either, so he didn't ask in case it isn't.`,
+  `As for the families, they just stare at us in shock.`,
+  `Their lives were changed forever when Thresh and Rue were lost, but this gift will change them again.`
+];
+
+const financialSupport = [
+  `優勝者の賞金の一か月分があれば、家族は一年間暮らせるだろう。`,
+  `私たちが生きている限り、彼らがお腹をすかせることはない。`
+];
+
+let reaction = `I look at Peeta and he gives me a sad smile.`;
+const rememberedVoice = `I hear Haymitch's voice.`;
+const haymitchComment = `“You could do a lot worse.”`;
+const realization = `At this moment, it's impossible to imagine how I could do any better.`;
+
+const kiss = `この贈り物は……本当に完璧だ。`;
+const affection = `だから、つま先立ちになって彼にキスをしても、無理をしているようには感じなかった。`;
+
+const ceremonyDetails = {
+  plaque: `The mayor steps forward and presents us each with a plaque (commemorative plate) that's so large I have to put down my bouquet to hold it.`,
+  ending: `The ceremony's about to end when I notice one of Rue's sisters staring at me.`,
+  description: `She must be about nine and is almost an exact replica of Rue, down to the way she stands with her arms slightly extended.`,
+  expression: `Despite the good news about the winnings, she's not happy.`
+};
+
+const girl'sExpression = `実際、彼女の目には、私を責める気持ちが表れていた。`;
+const uncomfortableQuestion = `私がRueを助けられなかったからだろうか。`;
+
+const realizationOfGuilt = [
+  `No.`,
+  `It's because I still haven't thanked her, I think.`,
+  `A wave of shame rushes through me.`,
+  `The girl is right.`
+];
+
+const responsibility = `Peetaにすべてを任せて、何も言わずにここに立っているなんて、どうしてできるだろう。`;
+const rueMemory = `もしRueが勝っていたら、私の死を黙って見過ごすことは決してなかったはずだ。`;
+
+const flowers = `I remember how I took care in the arena to cover her with flowers, to make sure her loss did not go unnoticed.`;
+const gesture = `But that gesture will mean nothing if I don't support it now.`;
+const interruption = `“Wait!”`;
+const movement = `I stumble forward, pressing the plaque to my chest.`;
+
+const speechDeadline = `私が話すために与えられた時間はもう過ぎていたが、それでも何かを言わなければならない。`;
+const obligation = `私はあまりにも多くの借りがある。`;
+
+const confession = [
+  `And even if I had pledged (promised) all my winnings to the families, it would not excuse my silence today.`,
+  `“Wait, please.”`,
+  `I don't know how to start, but once I do, the words rush from my lips as if they've been forming in the back of my mind for a long time.`,
+  `“I want to give my thanks to the tributes of District Eleven,” I say.`
+];
+
+const womenOnStage = `Threshの側にいる二人の女性を見る。`;
+const firstWords = `「Threshとは、一度だけ話したことがあります。」`;
+
+const threshMemories = [
+  `Just long enough for him to spare (let live) my life.`,
+  `I didn't know him, but I always respected him.`,
+  `For his power.`,
+  `For his refusal to play the Games on anyone's terms but his own.`
+];
+
+const careersAndThresh = `最初からCareerたちは彼を仲間にしようとしたが、彼は応じなかった。`;
+const respect = `その点を私は尊敬していた。`;
+
+const oldWoman = `For the first time the old hunched woman — is she Thresh's grandmother? — raises her head and the trace of a smile plays on her lips.`;
+
+const silentAudience = {
+  observation: `The crowd has fallen silent now, so silent that I wonder how they manage it.`,
+  explanation: `They must all be holding their breath.`,
+  movement: `I turn to Rue's family.`,
+  confession: `“But I feel as if I did know Rue, and she'll always be with me.`
+};
+
+const rueConnection = `でも、Rueのことは知っていたように感じるし、彼女はこれからもずっと私の心の中にいる。`;
+const beautifulThings = `美しいものを見るたびに、彼女を思い出す。`;
+
+const memoriesOfRue = [
+  `I see her in the yellow flowers that grow in the Meadow by my house.`,
+  `I see her in the mockingjays that sing in the trees.`,
+  `But most of all, I see her in my sister, Prim.`,
+  `My voice is undependable, but I am almost finished.`
+];
+
+const gratitudeForChildren = `「あなたたちの子どもたちに感謝します。」`;
+const addressTheCrowd = `私はあごを上げて、群衆に向き直った。`;
+
+const finalThanks = `“And thank you all for the bread.”`;
+const vulnerableMoment = `I stand there, feeling broken and small, thousands of eyes trained on me.`;
+const pause = `There's a long pause.`;
+const firstWhistle = `Then, from somewhere in the crowd, someone whistles Rue's four-note mocking-jay tune.`;
+
+const orchardSignal = `果樹園（kajuen, orchard）での仕事が終わったことを知らせる合図だった。`;
+const arenaSignal = `アリーナで安全を意味する合図だった。`;
+
+const whistler = [
+  `By the end of the tune, I have found the whistler, a wizened (old and wrinkled) old man in a faded red shirt and overalls.`,
+  `His eyes meet mine.`,
+  `What happens next is not an accident.`,
+  `It is too well executed to be spontaneous (unplanned), because it happens in complete unison (all together).`
+];
+
+const salute = `群衆の一人ひとりが、左手の真ん中の三本の指を唇に当て、私に向かって差し出した。`;
+const districtTradition = `それはDistrict 12の合図で、アリーナでRueに最後の別れを告げたときのものだった。`;
+
+const snowAndTheDistricts = [
+  `If I hadn't spoken to President Snow, this gesture might move me to tears.`,
+  `But with his recent orders to calm the districts fresh in my ears, it fills me with dread.`,
+  `What will he think of this very public salute to the girl who defied the Capitol?`,
+  `The full impact of what I've done hits me.`
+];
+
+const unintendedAction = `私はただ感謝を伝えたかっただけなのに、危険な行動を引き起こしてしまった。`;
+const dangerousMessage = `District 11の人々による、反抗（hankō, dissent）のしるしだった。`;
+
+const politicalConsequences = [
+  `This is exactly the kind of thing I am supposed to be defusing (making less dangerous)!`,
+  `I try to think of something to say to undermine what has just happened, to negate it, but I can hear the slight burst of static (radio interference) indicating my microphone has been cut off and the mayor has taken over.`,
+  `Peeta and I acknowledge a final round of applause.`,
+  `He leads me back toward the doors, unaware that anything has gone wrong.`
+];
+
+const dizziness = `私は気分がおかしくなり、少し立ち止まらなければならなかった。`;
+const sunlight = `明るい日差しの小さな光が、目の前で踊るように見えた。`;
+
+const shortConversation = [
+  `“Are you all right?” Peeta asks.`,
+  `“Just dizzy.`,
+  `The sun was so bright,” I say.`,
+  `I see his bouquet.`
+];
+
+const forgottenFlowers = `「花を置き忘れた」と、私は小さな声で言った。`;
+const peetaOffers = `「僕が取ってくるよ」と彼は言った。`;
+
+const finalMoments = {
+  response: `“I can,” I answer.`,
+  building: `We would be safe inside the Justice Building by now, if I hadn't stopped, if I hadn't left my flowers.`,
+  view: `Instead, from the deep shade of the verandah (porch), we see the whole thing.`,
+  approach: `A pair of Peacekeepers dragging the old man who whistled to the top of the steps.`
+};
+
+const execution = `彼を群衆の前でひざまずかせる（hizamazukaseru, make kneel）。`;
+const finalShot = `そして、彼の頭を撃ち抜く（uchinuku, shoot through）。`;
+
+console.log(stage.platform);
+console.log(peetaSpeech.promise);
+console.log(finalMoments.view);
