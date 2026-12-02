@@ -364,3 +364,392 @@ const finalThoughts = [
 ];
 
 console.log("Chapter scene data loaded.");
+
+
+const record = (line) => console.log(line);
+
+// Scene transcript: dialogue, paintings, and the arrival in District Eleven.
+
+const block01 = [
+  `“So what's wrong?” he asks.`,
+  `I can't tell him.`,
+  `I pick at the clump (a compact mass) of weeds.`,
+  `“Let's start with something more basic.`,
+];
+block01.forEach(record);
+
+const block01Translation = {
+  first: `「君が僕を救うためなら命をかけると分かっているのに、好きな色も知らないなんて不思議だと思わない？」と彼は言う。`,
+  second: `思わず笑みがこぼれる。`,
+};
+Object.values(block01Translation).forEach(record);
+
+record(`“Green.`);
+record(`What's yours?”`);
+
+const block02Details = [
+  `“Orange,” he says.`,
+  `“Orange?`,
+];
+block02Details.forEach(record);
+
+record(`「エフィーの髪みたいな色？」と私は言う。`);
+record(`「もう少し落ち着いた色だよ」と彼は言う。`);
+
+const block03 = {
+  first: `“More like ... sunset.”`,
+  second: `Sunset.`,
+  third: `I can see it immediately, the rim of the descending sun, the sky streaked with soft shades of orange.`,
+  fourth: `Beautiful.`,
+};
+for (const line of Object.values(block03)) record(line);
+
+const block03Translation = [
+  `トラのユリのクッキーを思い出し、Peetaがまた話してくれるようになった今、President Snowのことを最初から全部話したくてたまらない。`,
+  `でも、Haymitchはそんなことを望まないと分かっている。`
+];
+block03Translation.forEach(record);
+
+const block04First = `I'd better stick to small talk.`;
+const block04Second = `“You know, everyone's always raving about your paintings.`;
+record(block04First);
+record(block04Second);
+
+const block04English = {
+  third: `I feel bad I haven't seen them,” I say.`,
+  fourth: `“Well, I've got a whole train car full.”`,
+};
+Object.values(block04English).forEach(record);
+
+const block04Japanese = {
+  first: `彼は立ち上がり、私に手を差し出す。`,
+  second: `「おいで」と彼は言う。`,
+};
+Object.values(block04Japanese).forEach(record);
+
+const block05 = [
+  `It's good to feel his fingers entwined (twisted or linked together) with mine again, not for show but in actual friendship.`,
+  `We walk back to the train hand in hand.`,
+  `At the door, I remember.`,
+  `“I've got to apologize to Effie first.”`,
+];
+block05.forEach(record);
+
+const block05Translation = {
+  first: `「大げさなくらい謝ってもいいよ」とPeetaが言う。`,
+  second: `みんながまだ昼食をとっている食堂車に戻ると、私はEffieに謝るが、自分では大げさすぎると思うその謝罪も、彼女にとっては失礼な態度の埋め合わせ(umeawase, compensation)にちょうどよいくらいだろう。`,
+};
+Object.values(block05Translation).forEach(record);
+
+record(`To her credit, Effie accepts graciously.`);
+record(`She says it's clear I'm under a lot of pressure.`);
+
+const block06Details = [
+  `And her comments about the necessity of someone attending to the schedule only last about five minutes.`,
+  `Really, I've gotten off easily.`,
+];
+block06Details.forEach(record);
+
+record(`Effieの話が終わると、Peetaは絵を見せるために、私を何両か先の車両へ連れていく。`);
+record(`私はどんな絵を想像していたのか、自分でも分からない。`);
+
+const block07 = {
+  first: `Larger versions of the flower cookies maybe.`,
+  second: `But this is something entirely different.`,
+  third: `Peeta has painted the Games.`,
+  fourth: `Some you wouldn't get right away, if you hadn't been with him in the arena yourself.`,
+};
+for (const line of Object.values(block07)) record(line);
+
+const block07Translation = [
+  `洞窟のすき間から水がしたたり落ちる様子。`,
+  `乾いた池の底。`
+];
+block07Translation.forEach(record);
+
+const block08First = `A pair of hands, his own, digging for roots.`;
+const block08Second = `Others any viewer would recognize.`;
+record(block08First);
+record(block08Second);
+
+const block08English = {
+  third: `The golden horn called the Cornucopia (a horn-shaped container symbolizing abundance).`,
+  fourth: `Clove arranging the knives inside her jacket.`,
+};
+Object.values(block08English).forEach(record);
+
+const block08Japanese = {
+  first: `その一つは、ブロンドで緑の目をした、Glimmerと思われる獣だった。うなり声を上げながら、私たちに向かってくる。`,
+  second: `そして、私。`,
+};
+Object.values(block08Japanese).forEach(record);
+
+const block09 = [
+  `I am everywhere.`,
+  `High up in a tree.`,
+  `Beating a shirt against the stones in the stream.`,
+  `Lying unconscious in a pool of blood.`,
+];
+block09.forEach(record);
+
+const block09Translation = {
+  first: `一つはどれだか分からないが、Peetaの熱が高かったときの私の姿なのかもしれず、私の目とまったく同じ銀色がかった灰色の霧から現れている。`,
+  second: `「どう思う？」と彼が尋ねる。`,
+};
+Object.values(block09Translation).forEach(record);
+
+record(`“I hate them,” I say.`);
+record(`I can almost smell the blood, the dirt, the unnatural breath of the mutt.`);
+
+const block10Details = [
+  `“All I do is go around trying to forget the arena and you've brought it, back to life.`,
+  `How do you remember these things so exactly?”`,
+];
+block10Details.forEach(record);
+
+record(`「毎晩、夢に見るんだ」と彼は言う。`);
+record(`彼の言いたいことは分かる。`);
+
+const block11 = {
+  first: `Nightmares (frightening dreams) — which I was no stranger to before the Games — now plague me whenever I sleep.`,
+  second: `But the old standby, the one of my father being blown to bits in the mines, is rare.`,
+  third: `Instead I relive versions of what happened in the arena.`,
+  fourth: `My worthless attempt to save Rue.`,
+};
+for (const line of Object.values(block11)) record(line);
+
+const block11Translation = [
+  `Peetaが血を流して死にかけている姿。`,
+  `私の手の中で、ふくらんだGlimmerの体が崩れていく。`
+];
+block11Translation.forEach(record);
+
+const block12First = `Cato's horrific end with the muttations (genetically altered creatures).`;
+const block12Second = `These are the most frequent visitors.`;
+record(block12First);
+record(block12Second);
+
+const block12English = {
+  third: `“Me, too.`,
+  fourth: `Does it help?`,
+};
+Object.values(block12English).forEach(record);
+
+const block12Japanese = {
+  first: `それを絵に描けば、忘れられるの？`,
+  second: `「分からない。」`,
+};
+Object.values(block12Japanese).forEach(record);
+
+const block13 = [
+  `I think I'm a little less afraid of going to sleep at night, or I tell myself I am,” he says.`,
+  `“But they haven't gone anywhere.”`,
+  `“Maybe they won't.`,
+  `Haymitch’s haven't.`,
+];
+block13.forEach(record);
+
+const block13Translation = {
+  first: `Haymitchはそう言わないが、暗い場所で眠りたがらないのはそのためだと思う。`,
+  second: `「いや。」`,
+};
+Object.values(block13Translation).forEach(record);
+
+record(`But for me, it's better to wake up with a paintbrush than a knife in my hand,” he says.`);
+record(`“So you really hate them?”`);
+
+const block14Details = [
+  `“Yes.`,
+  `But they're extraordinary.`,
+];
+block14Details.forEach(record);
+
+record(`「本当に」と私は言う。`);
+record(`実際、その通りだ。`);
+
+const block15 = {
+  first: `But I don't want to look at them anymore.`,
+  second: `“Want to see my talent?`,
+  third: `Cinna did a great job on it.”`,
+  fourth: `Peeta laughs.`,
+};
+for (const line of Object.values(block15)) record(line);
+
+const block15Translation = [
+  `「またあとで」と彼は言う。`,
+  `列車が動き出し、窓の外では景色が流れていく。`
+];
+block15Translation.forEach(record);
+
+const block16First = `“Come on, we're almost to District Eleven.`;
+const block16Second = `Let's go take a look at it.”`;
+record(block16First);
+record(block16Second);
+
+const block16English = {
+  third: `We go down to the last car on the train.`,
+  fourth: `There are chairs and couches to sit on, but what's wonderful is that the back windows retract (pull back or withdraw) into the ceiling so you're riding outside, in the fresh air, and you can see a wide sweep of the landscape.`,
+};
+Object.values(block16English).forEach(record);
+
+const block16Japanese = {
+  first: `乳牛の群れが草を食べている、広くて何もない畑が続いている。`,
+  second: `木が多い私たちの故郷とはまったく違う。`,
+};
+Object.values(block16Japanese).forEach(record);
+
+const block17 = [
+  `We slow slightly and I think we might be coming in for another stop, when a fence rises up before us.`,
+  `Towering at least thirty-five feet in the air and topped with wicked coils of barbed (fitted with sharp points) wire, it makes ours back in District 12 look childish.`,
+  `My eyes quickly inspect the base, which is lined with enormous metal plates.`,
+  `There would be no burrowing (digging underground) under those, no escaping to hunt.`,
+];
+block17.forEach(record);
+
+const block17Translation = {
+  first: `その先には見張り台があり、間隔(kankaku, interval)をあけて並んでいる。武装した(busō shita, armed)警備員がいて、周りの野花の畑にはまったく似合わない。`,
+  second: `「これは珍しいね」とPeetaが言う。`,
+};
+Object.values(block17Translation).forEach(record);
+
+record(`Rue did give me the impression that the rules in District 11 were more harshly enforced.`);
+record(`But I never imagined something like this.`);
+
+const block18Details = [
+  `Now the crops begin, stretched out as far as the eye can see.`,
+  `Men, women, and children wearing straw hats to keep off the sun straighten up, turn our way, take a moment to stretch their backs as they watch our train go by.`,
+];
+block18Details.forEach(record);
+
+record(`遠くに果樹園(kajuen, orchard)が見え、Rueは木の一番高い枝から果物を集める仕事をしていたのだろうかと思う。`);
+record(`小さな小屋の集まりがあちこちに現れるが、Seamの家と比べればずっと立派なものの、どこも人がいない。`);
+
+const block19 = {
+  first: `Every hand must be needed for the harvest.`,
+  second: `On and on it goes.`,
+  third: `I can't believe the size of District 11.`,
+  fourth: `“How many people do you think live here?” Peeta asks.`,
+};
+for (const line of Object.values(block19)) record(line);
+
+const block19Translation = [
+  `私は首を横に振る。`,
+  `学校では、ここは大きな地区だと教わるだけだ。`
+];
+block19Translation.forEach(record);
+
+const block20First = `No actual figures on the population.`;
+const block20Second = `But those kids we see on camera waiting for the reaping (the selection of tributes) each year, they can't be but a sampling of the ones who actually live here.`;
+record(block20First);
+record(block20Second);
+
+const block20English = {
+  third: `What do they do?`,
+  fourth: `Have preliminary drawings?`,
+};
+Object.values(block20English).forEach(record);
+
+const block20Japanese = {
+  first: `先に当選者を決めて、その子たちが群衆の中にいるようにするのだろうか。`,
+  second: `いったいどうしてRueが、代わりに立つ者など風しかいないあの舞台に立つことになったのだろう。`,
+};
+Object.values(block20Japanese).forEach(record);
+
+const block21 = [
+  `I begin to weary of the vastness (great size or extent), the endlessness of this place.`,
+  `When Effie comes to tell us to dress, I don't object.`,
+  `I go to my compartment and let the prep team do my hair and makeup.`,
+  `Cinna comes in with a pretty orange frock (a dress) patterned with autumn leaves.`,
+];
+block21.forEach(record);
+
+const block21Translation = {
+  first: `Peetaはこの色をとても気に入るだろうと思う。`,
+  second: `EffieはPeetaと私を集め、その日の予定を最後にもう一度説明する。`,
+};
+Object.values(block21Translation).forEach(record);
+
+record(`In some districts the victors ride through the city while the residents cheer.`);
+record(`But in 11 — maybe because there's not much of a city to begin with, things being so spread out, or maybe because they don't want to waste so many people while the harvest is on — the public appearance is confined to the square.`);
+
+const block22Details = [
+  `It takes place before their Justice Building, a huge marble structure.`,
+  `Once, it must have been a thing of beauty, but time has taken its toll.`,
+];
+block22Details.forEach(record);
+
+record(`テレビでさえ、ツタが崩れかけた建物の正面を覆い、屋根が傾いているのが見える。`);
+record(`広場の周りには古びた店が並び、そのほとんどが閉まっている。`);
+
+const block23 = {
+  first: `Wherever the wellto-do live in District 11, it's not here.`,
+  second: `Our entire public performance will be staged outside on what Effie refers to as the verandah (a roofed porch), the tiled expanse between the front doors and the stairs that's shaded by a roof supported by columns.`,
+  third: `Peeta and I will be introduced, the mayor of 11 will read a speech in our honor, and we'll respond with a scripted (written in advance) thank-you provided by the Capitol.`,
+  fourth: `If a victor had any special allies among the dead tributes, it is considered good form to add a few personal comments as well.`,
+};
+for (const line of Object.values(block23)) record(line);
+
+const block23Translation = [
+  `本当はRueとThreshについても話すべきだが、家で何度書こうとしても、二人のことを話すと感情を抑えられなくなり、目の前の紙には何も書けなかった。`,
+  `幸い、Peetaはすでに短い文章を考えていて、少し直せば二人分の言葉として使える。`
+];
+block23Translation.forEach(record);
+
+const block24First = `At the end of the ceremony, we'll be presented with some sort of plaque (a flat commemorative plate), and then we can withdraw to the Justice Building, where a special dinner will be served.`;
+const block24Second = `As the train is pulling into the District 11 station, Cinna puts the finishing touches on my outfit, switching my orange hairband for one of metallic gold and securing the mockingjay pin I wore in the arena to my dress.`;
+record(block24First);
+record(block24Second);
+
+const block24English = {
+  third: `There's no welcoming, committee on the platform, just a squad of eight Peacekeepers who direct us into the back of an armored truck.`,
+  fourth: `Effie sniffs as the door clanks closed behind us.`,
+};
+Object.values(block24English).forEach(record);
+
+const block24Japanese = {
+  first: `「全員ではないよ、Effie」と私は思う。`,
+  second: `「私だけだ。」`,
+};
+Object.values(block24Japanese).forEach(record);
+
+const block25 = [
+  `Just me, I think.`,
+  `The truck lets us out at the back of the Justice Building.`,
+  `We're hurried inside.`,
+  `I can smell an excellent meal being prepared, but it doesn't block out the odors of mildew (a type of mold) and rot.`,
+];
+block25.forEach(record);
+
+const block25Translation = {
+  first: `周りを見る時間はまったく与えられなかった。`,
+  second: `広場で国歌が始まるのが聞こえ、私たちは正面玄関へ急いで向かう。`,
+};
+Object.values(block25Translation).forEach(record);
+
+record(`Someone clips a microphone on me.`);
+record(`Peeta takes my left hand.`);
+
+const block26Details = [
+  `The mayor's introducing us as the massive doors open with a groan.`,
+  `“Big smiles!” Effie says, and gives us a nudge.`,
+];
+block26Details.forEach(record);
+
+record(`私たちの足が前へと動き始める。`);
+record(`いよいよだ。`);
+
+const block27 = {
+  first: `This is where I have to convince everybody how in love I am with Peeta, I think.`,
+  second: `The solemn (serious and formal) ceremony is pretty tightly mapped out, so I'm not sure how to do it.`,
+  third: `It's not a time for kissing, but maybe I can work one in.`,
+  fourth: `There's loud applause, but none of the other responses we got in the Capitol, the cheers and whoops (shouts of excitement) and whistles.`,
+};
+for (const line of Object.values(block27)) record(line);
+
+const block27Translation = [
+  `屋根のあるベランダを歩いていくと、屋根が終わり、強い日差しの中、大理石(dairiseki, marble)の大きな階段の上に立つ。`,
+  `目が光に慣れると、広場の建物には、荒れた様子を隠すための旗が飾られているのが見えた。`
+];
+block27Translation.forEach(record);
+
+record(`It's packed with people, but again, just a fraction of the number who live here.`);
