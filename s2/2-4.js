@@ -764,7 +764,7 @@ const stage = {
 const rueSiblings = `彼女の5人の弟や妹は、彼女によく似ていた。`;
 const rueAppearance = `細い体つきと、明るく輝く茶色の目。`;
 
-const openingScene = [
+const openingScene2 = [
   `They form a flock (group of birds) of small dark birds.`,
   `The applause dies out and the mayor gives the speech in our honor.`,
   `Two little girls come up with tremendous bouquets of flowers.`,
@@ -811,7 +811,7 @@ const ceremonyDetails = {
   expression: `Despite the good news about the winnings, she's not happy.`
 };
 
-const girl'sExpression = `実際、彼女の目には、私を責める気持ちが表れていた。`;
+const girlsExpression = `実際、彼女の目には、私を責める気持ちが表れていた。`;
 const uncomfortableQuestion = `私がRueを助けられなかったからだろうか。`;
 
 const realizationOfGuilt = [
@@ -912,7 +912,7 @@ const politicalConsequences = [
 const dizziness = `私は気分がおかしくなり、少し立ち止まらなければならなかった。`;
 const sunlight = `明るい日差しの小さな光が、目の前で踊るように見えた。`;
 
-const shortConversation = [
+const shortConversation1 = [
   `“Are you all right?” Peeta asks.`,
   `“Just dizzy.`,
   `The sun was so bright,” I say.`,
