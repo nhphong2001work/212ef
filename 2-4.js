@@ -355,7 +355,7 @@ const KatnissResponse = [
   "「いいよ」と私は答える。",
   "彼の申し出のおかげで、少し気持ちが楽になった。"
 ];
-
+  
 // The conversation has finally started again.
 const finalThoughts = [
   "Less duplicitous (dishonest) somehow.",
