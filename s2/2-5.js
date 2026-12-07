@@ -345,3 +345,241 @@ const portiaResponse = [
 ];
 
 console.log("Scene sequence loaded.");
+
+
+
+const emit = (section) => {
+    const lines = Array.isArray(section) ? section : Object.values(section);
+    console.log(lines.join("\n"));
+};
+
+// Opening tension
+emit([
+    "I can't help thinking this is the direct result of Haymitch, Peeta, and me disappearing earlier in the day.",
+    "It's a little reassuring, actually, to think that Haymitch might have been right.",
+    "That no one would have been monitoring the dusty dome where we talked.",
+    "Although I bet they are now."
+]);
+
+emit({
+    reaction: "Effieはとてもつらそうな顔をしていたので、私は思わず彼女を抱きしめた。",
+    response: "「それはひどいですね、Effie。」"
+});
+
+const dinnerSuggestion = [
+    "Maybe we shouldn't go to the dinner at all.",
+    "At least until they've apologized.",
+    "I know she'll never agree to this, but she brightens considerably at the suggestion, at the validation (confirmation) of her complaint.",
+    "“No, I'll manage."
+];
+
+emit(dinnerSuggestion);
+
+emit({
+    job: "それも私の仕事の一部だから、良い時も悪い時も乗り越えるわ。",
+    dinner: "「でも、あなたたち二人に夕食を欠席させるわけにはいかない」と彼女は言う。"
+});
+
+// Preparing for the entrance
+emit([
+    "“But thank you for the offer, Katniss.”",
+    "Effie arranges us in formation (arrangement) for our entrance.",
+    "First the prep teams, then her, the stylists, Haymitch.",
+    "Peeta and I, of course, bring up the rear."
+]);
+
+emit({
+    music: "下のどこかで、音楽家たちが演奏を始めた。",
+    entrance: "小さな行列(gyōretsu, procession)の先頭が階段を下り始めると、Peetaと私は手をつないだ。"
+});
+
+emit([
+    "“Haymitch says I was wrong to yell at you.",
+    "You were only operating under his instructions,” says Peeta.",
+    "“And it isn't as if I haven't kept things from you in the past.”",
+    "I remember the shock of hearing Peeta confess his love for me in front of all of Panem."
+]);
+
+emit({
+    memory: "Haymitchはそのことを知っていたのに、私には教えてくれなかった。",
+    confession: "「インタビューの後、私もいくつか物を壊したと思う。」"
+});
+
+const honesty = [
+    "“Just an urn,” he says.",
+    "“And your hands.",
+    "There's no point to it anymore, though, is there?",
+    "Not being straight with each other?” I say."
+];
+
+emit(honesty);
+
+emit({
+    answer: "「もう意味はない」とPeetaは言う。",
+    position: "Effieに言われたとおり、私たちは階段の上でHaymitchに15段分先に行かせた。"
+});
+
+// A question before the ceremony
+emit([
+    "“Was that really the only time you kissed Gale?”",
+    "I'm so startled I answer.",
+    "“Yes.”",
+    "With all that has happened today, has that question actually been preying (troubling) on him?"
+]);
+
+emit({
+    count: "「15段だ。」",
+    signal: "「行こう」と彼は言う。"
+});
+
+emit([
+    "A light hits us, and I put on the most dazzling smile I can.",
+    "We descend the steps and are sucked into what becomes an indistinguishable (impossible to tell apart) round of dinners, ceremonies, and train rides.",
+    "Each day it's the same.",
+    "Wake up."
+]);
+
+emit({
+    clothing: "服を着る。",
+    journey: "歓声を上げる群衆の中を通って移動する。"
+});
+
+// The daily victory tour routine
+emit([
+    "Listen to a speech in our honor.",
+    "Give a thank-you speech in return, but only the one the Capitol gave us, never any personal additions now.",
+    "Sometimes a brief tour: a glimpse of the sea in one district, towering forests in another, ugly factories, fields of wheat, stinking refineries.",
+    "Dress in evening clothes."
+]);
+
+emit({
+    dinner: "夕食会に出席する。",
+    train: "列車に乗る。"
+});
+
+emit([
+    "During ceremonies, we are solemn and respectful but always linked together, by our hands, our arms.",
+    "At dinners, we are borderline delirious (wildly excited) in our love for each other.",
+    "We kiss, we dance, we get caught trying to sneak away to be alone.",
+    "On the train, we are quietly miserable as we try to assess what effect we might be having."
+]);
+
+emit({
+    atmosphere: "私たちの個人的な演説が反対意見を引き起こさなくても、鍋があふれる直前のような緊張感が空気の中にある。",
+    exception: "それはどこでも感じられるわけではない。"
+});
+
+const crowds = [
+    "Some crowds have the wearycattle feel that I know District 12 usually projects at the victors' ceremonies.",
+    "But in others — particularly 8, 4, and 3 — there is genuine elation (great happiness) in the faces of the people at the sight of us, and under the elation, fury.",
+    "When they chant my name, it is more of a cry for vengeance (revenge) than a cheer.",
+    "When the Peacekeepers move in to quiet an unruly (disorderly) crowd, it presses back instead of retreating."
+];
+
+emit(crowds);
+
+emit({
+    realization: "そして、これを変えるために私にできることは何もないと分かっている。",
+    hopelessness: "どれほど本物らしく愛を見せても、この流れを変えることはできない。"
+});
+
+// The pressure begins to show
+emit([
+    "If my holding out those berries was an act of temporary insanity (brief loss of reason), then these people will embrace insanity, too.",
+    "Cinna begins to take in my clothes around the waist.",
+    "The prep team frets over the circles under my eyes.",
+    "Effie starts giving me pills to sleep, but they don't work."
+]);
+
+emit({
+    result: "十分ではなかった。",
+    nightmares: "眠りに落ちても、数も激しさも増した悪夢(akumu, nightmare)に起こされてしまう。"
+});
+
+emit([
+    "Peeta, who spends much of the night roaming the train, hears me screaming as I struggle to break out of the haze of drugs that merely prolong the horrible dreams.",
+    "He manages to wake me and calm me down.",
+    "Then he climbs into bed to hold me until I fall back to sleep.",
+    "After that, I refuse the pills."
+]);
+
+emit({
+    routine: "でも毎晩、私は彼をベッドに入れる。",
+    protection: "競技場(kyōgijō, arena)にいた時のように、私たちは互いを抱きしめ、いつ襲ってくるか分からない危険に備えながら暗い夜を過ごす。"
+});
+
+emit([
+    "Nothing else happens, but our arrangement quickly becomes a subject of gossip on the train.",
+    "When Effie brings it up to me, I think, Good.",
+    "Maybe it will get back to President Snow.",
+    "I tell her we'll make an effort to be more discreet (careful and private), but we don't."
+]);
+
+// Districts 2 and 1
+emit({
+    appearances: "第2地区と第1地区で続けて行われた訪問は、特別につらいものだった。",
+    tributes: "第2地区の出場者であるCatoとCloveは、Peetaと私がいなければ、二人とも故郷に帰れたかもしれない。"
+});
+
+emit([
+    "I personally killed the girl, Glimmer, and the boy from District 1.",
+    "As I try to avoid looking at his family, I learn that his name was Marvel.",
+    "How did I never know that?",
+    "I suppose that before the Games I didn't pay attention, and afterward I didn't want to know."
+]);
+
+emit({
+    arrival: "Capitolに着くころには、私たちは必死になっていた。",
+    appearances: "私たちは、熱狂している群衆の前に何度も姿を見せる。"
+});
+
+// The Capitol audience
+emit([
+    "There is no danger of an uprising (rebellion) here among the privileged, among those whose names are never placed in the reaping (selection ceremony) balls, whose children never die for the supposed crimes committed generations ago.",
+    "We don't need to convince anybody in the Capitol of our love but hold to the slim hope that we can still reach some of those we failed to convince in the districts.",
+    "Whatever we do seems too little, too late.",
+    "Back in our old quarters in the Training Center, I'm the one who suggests the public marriage proposal."
+]);
+
+emit({
+    agreement: "Peetaはそれをすると同意したが、その後長い間、自分の部屋に閉じこもった。",
+    advice: "Haymitchは彼を一人にしておくように私に言う。"
+});
+
+emit([
+    "“I thought he wanted it, anyway,” I say.",
+    "“Not like this,” Haymitch says.",
+    "“He wanted it to be real.”",
+    "I go back to my room and lie under the covers, trying not to think of Gale and thinking of nothing else."
+]);
+
+// The public proposal
+emit({
+    questions: "その夜、Training Centerの前のステージで、私たちは質問に答えながら、何とかインタビューを進めた。",
+    interview: "Caesar Flickermanは、きらきらした濃い青のスーツを着て、髪やまぶた、唇も薄い青に染めたまま、完璧にインタビューを進行する。"
+});
+
+emit([
+    "When he asks us about the future, Peeta gets down on one knee, pours out his heart, and begs me to marry him.",
+    "I, of course, accept.",
+    "Caesar is beside himself, the Capitol audience is hysterical, shots of crowds around Panem show a country besotted (deeply captivated) with happiness.",
+    "President Snow himself makes a surprise visit to congratulate us."
+]);
+
+emit({
+    approval: "彼はPeetaの手を握り、認めるように肩を軽くたたく。",
+    embrace: "彼は私を抱きしめ、血とバラの匂いで包み、私の頬に柔らかなキスをする。"
+});
+
+// Snow's silent answer
+emit([
+    "When he pulls back, his fingers digging into my arms, his face smiling into mine, I dare to raise my eyebrows.",
+    "They ask what my lips can't.",
+    "Did I do it?",
+    "Was it enough?"
+]);
+
+emit({
+    question: "すべてをあなたに任せ、演技を続け、Peetaと結婚すると約束した。それで十分だったのだろうか。",
+    answer: "答える代わりに、彼はほとんど気づかないほど小さく首を横に振った。"
+});
