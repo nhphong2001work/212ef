@@ -482,3 +482,284 @@ passage.push(...finalThoughts);
 
 const completeText = passage.join("\n");
 console.log(completeText);
+
+// The dessert table has caught Peeta's attention.
+const cakeDisplay = [
+  `I find Peeta admiring a table of elaborately (in a detailed way) decorated cakes.`,
+  `Bakers have come in from the kitchen especially to talk frosting with him, and you can see them tripping over one another
+  to answer his questions.`,
+  `At his request, they assemble an assortment (a variety) of little cakes for him to take back to District 12,
+  where he can examine their work in quiet.`,
+  `“Effie said we have to be on the train at one.`
+];
+
+const timeCheck = [
+  "彼は周りを見ながら、「今何時だろう」と言った。",
+  "「もうすぐ真夜中よ」と私は答えた。"
+];
+
+// The farewell schedule is already underway.
+const farewellDetails = {
+  snack: `I pluck a chocolate flower from a cake with my fingers and nibble on it, so beyond worrying about manners.`,
+  announcement: `“Time to say thank you and farewell!” trills Effie at my elbow.`,
+  timing: `It's one of those moments when I just love her compulsive (hard to control) punctuality.`,
+  departure: `We collect Cinna and Portia, and she escorts us around to say good-bye to important people,
+  then herds us to the door.`
+};
+
+const presidentQuestion = [
+  "Peeta asked,「スノー大統領にもお礼を言わなくていいの？」",
+  "「ここは大統領の家なのに」と彼は言った。"
+];
+
+// Effie has already taken care of the arrangements.
+const presidentVisit = {
+  reply: `“Oh, he's not a big one for parties.`,
+  reason: `Too busy,” says Effie.`,
+  arrangements: `“I've already arranged for the necessary notes and gifts to be sent to him tomorrow.`,
+  discovery: `There you are!” Effie gives a little wave to two Capitol attendants who have an inebriated (drunk) Haymitch
+  propped up between them.`
+};
+
+const returnJourney = [
+  "私たちは窓が暗くなった車に乗り、Capitolの町を通って駅へ向かった。",
+  "後ろの車には、準備チームの人たちが乗っていた。"
+];
+
+// The crowds make the journey slow.
+const journeyHome = [
+  `The throngs (large crowds) of people celebrating are so thick it's slow going.`,
+  `But Effie has this all down to a science, and at exactly one o'clock we are back on the train
+  and it's pulling out of the station.`,
+  `Haymitch is deposited (put down) in his room.`,
+  `Cinna orders tea and we all take seats around the table while Effie rattles (shakes noisily) her schedule papers
+  and reminds us we're still on tour.`
+];
+
+const eveningSchedule = [
+  "Effieは、District Twelveの収穫祭について考える必要があると言った。",
+  "それから、お茶を飲んですぐに寝ようと提案した。"
+];
+
+const quietNight = {
+  conclusion: `No one argues.`,
+  waking: `When I open my eyes, it's early afternoon.`,
+  position: `My head rests on Peeta's arm.`,
+  memory: `I don't remember him coming in last night.`
+};
+
+const morningConversation = [
+  "彼を起こさないように気をつけて振り返ると、彼はもう目を覚ましていた。",
+  "彼は「昨夜は悪い夢を見なかったね」と言った。"
+];
+
+// A peaceful night feels unusual.
+const nightmareDiscussion = [
+  `“What?” I ask.`,
+  `“You didn't have any nightmares last night,” he says.`,
+  `He's right.`,
+  `For the first time in ages I've slept through the night.`
+];
+
+const dreamBeginning = [
+  "「でも、夢を見たの」と私は昔のことを思い出しながら言った。",
+  "「森の中で、Mockingjayの後をずっと追いかけていたの」"
+];
+
+// The dream brings back memories of Rue.
+const dreamDetails = {
+  duration: `For a long time.`,
+  identity: `It was Rue, really.`,
+  voice: `I mean, when it sang, it had her voice.`,
+  question: `“Where did she take you?” he says, brushing my hair off my forehead.`
+};
+
+const dreamAnswer = [
+  "「どこへ行ったのか分からない」と私は答えた。",
+  "「結局、どこにも着かなかったの」"
+];
+
+const happyDream = [
+  `“But I felt happy.”`,
+  `“Well, you slept like you were happy,” he says.`,
+  `“Peeta, how come I never know when you're having a nightmare?” I say.`,
+  `“I don't know.`
+];
+
+const nightmareExplanation = [
+  "彼は、悪い夢を見ても、大声を出したり暴れたりするわけではないと思うと言った。",
+  "ただ恐怖で体が動かなくなり、その状態から目を覚ますだけだと説明した。"
+];
+
+// Peeta rarely talks about his nightmares.
+const sleepingTogether = {
+  request: `“You should wake me,” I say, thinking about how I can interrupt his sleep two or three times
+  on a bad night.`,
+  concern: `About how long it can take to calm me down.`,
+  objection: `“It's not necessary.`,
+  explanation: `My nightmares are usually about losing you,” he says.`
+};
+
+const reassurance = [
+  "「君がここにいると分かれば、もう大丈夫だよ」とPeetaは言った。",
+  "うーん。"
+];
+
+const uncomfortableFeelings = [
+  `Peeta makes comments like this in such an offhand (casual) way, and it's like being hit in the gut.`,
+  `He's only answering my question honestly.`,
+  `He's not pressing me to reply in kind, to make any declaration of love.`,
+  `But I still feel awful, as if I've been using him in some terrible way.`
+];
+
+const personalQuestions = [
+  "私は彼を利用しているのだろうか。",
+  "分からない。"
+];
+
+// Their engagement makes the situation even more complicated.
+const engagementThoughts = {
+  guilt: `I only know that for the first time, I feel immoral (morally wrong) about him being here in my bed.`,
+  irony: `Which is ironic since we're officially engaged now.`,
+  comment: `“Be worse when we're home and I'm sleeping alone again,” he says.`,
+  realization: `That's right, we're almost home.`
+};
+
+const districtAgenda = [
+  "District 12での予定には、今夜Mayor Underseeの家での夕食会と、明日の収穫祭で広場に集まる勝利のお祝いがある。",
+  "私たちはいつも、Victory Tourの最後の日に収穫祭を祝うが、普段は家族や親しい友人と食事をするだけだ。"
+];
+
+// This year's celebration will be different.
+const harvestFestival = {
+  publicEvent: `This year it will be a public affair, and since the Capitol will be throwing it,
+  everyone in the whole district will have full bellies.`,
+  preparations: `Most of our prepping will take place at the mayor's house, since we're back to being covered in furs
+  for outdoor appearances.`,
+  arrival: `We're only at the train station briefly, to smile and wave as we pile into our car.`,
+  family: `We don't even get to see our families until the dinner tonight.`
+};
+
+const justiceBuildingMemories = [
+  "私は、Justice BuildingではなくMayorの家で夕食会が行われることをうれしく思っている。",
+  "Justice Buildingには、父の記念式典や、家族とのつらい別れの思い出が残っている。"
+];
+
+// The mayor's house feels more welcoming.
+const madgeIntroduction = [
+  `But I like Mayor Undersee's house, especially now that his daughter, Madge, and I are friends.`,
+  `We always were, in a way.`,
+  `It became official when she came to say good-bye to me before I left for the Games.`,
+  `When she gave me the mockingjay pin for luck.`
+];
+
+const friendshipProgress = [
+  "家に帰ってから、Madgeと私は一緒に過ごす時間が増えた。",
+  "Madgeにも、自由に使える時間がたくさんあることが分かった。"
+];
+
+// Their friendship took some time to develop.
+const gettingAlong = {
+  awkwardness: `It was a little awkward at first because we didn't know what to do.`,
+  otherGirls: `Other girls our age, I've heard them talking about boys, or other girls, or clothes.`,
+  personalities: `Madge and I aren't gossipy (fond of gossip) and clothes bore me to tears.`,
+  woods: `But after a few false starts, I realized she was dying to go into the woods,
+  so I've taken her a couple of times and showed her how to shoot.`
+};
+
+const sharedInterests = [
+  "Madgeは私にピアノを教えようとしているが、私は彼女の演奏を聞く方が好きだ。",
+  "私たちは時々、お互いの家で一緒に食事をする。"
+];
+
+const familyLife = {
+  preference: `Madge likes mine better.`,
+  parents: `Her parents seem nice but I don't think she sees a whole lot of them.`,
+  father: `Her father has District 12 to run and her mother gets fierce headaches
+  that force her to stay in bed for days.`,
+  suggestion: `“Maybe you should take her to the Capitol,” I said during one of them.`
+};
+
+const pianoConversation = [
+  "その日はピアノを弾かなかった。二階離れた場所でも、その音がMadgeの母親を苦しめたからだ。",
+  "「Capitolに行けば、きっと治してもらえると思う」と私は言った。"
+];
+
+// Even the mayor's family has limits.
+const capitolInvitation = [
+  `“Yes.`,
+  `But you don't go to the Capitol unless they invite you,” said Madge unhappily.`,
+  `Even the mayor's privileges (special rights) are limited.`,
+  `When we reach the mayor's house, I only have time to give Madge a quick hug
+  before Effie hustles (moves quickly) me off to the third floor to get ready.`
+];
+
+const preparations = [
+  "夕食までまだ一時間あったので、私はMadgeに会いに行くことにした。",
+  "銀色の長いドレスを着て準備を終えたあと、私は彼女を探しに部屋を出た。"
+];
+
+// Madge's room is on the second floor.
+const upstairs = {
+  bedroom: `Madge's bedroom is on the second floor along with several guest rooms and her father's study.`,
+  study: `I stick my head in the study to say hello to the mayor but it's empty.`,
+  television: `The television's droning (making a low continuous sound) on, and I stop to watch shots of Peeta and me
+  at the Capitol party last night.`,
+  footage: `Dancing, eating, kissing.`
+};
+
+const televisionAudience = [
+  "この映像は今ごろPanem中の家で放送されているだろう。",
+  "District 12の恋人たちの話に、視聴者もきっと飽きているはずだ。"
+];
+
+// Something interrupts the television broadcast.
+const unexpectedUpdate = [
+  `I'm leaving the room when a beeping noise catches my attention.`,
+  `I turn back to see the screen of the television go black.`,
+  `Then the words “UPDATE ON DISTRICT 8” start flashing.`
+];
+
+console.log("Scene data loaded.");
+
+const scene = [];
+
+// Opening
+const openin12g = [
+    "Instinctively I know this is not for my eyes but something intended only for the mayor.",
+    "I should go.",
+    "急いで。",
+    "それなのに、私はテレビに近づいてしまう。"
+];
+
+scene.push(...opening);
+
+// The television broadcast
+const broadcast = {
+    announcer: "An announcer I've never seen before appears.",
+    description: "It's a woman with graying hair and a hoarse, authoritative (confident and commanding) voice.",
+    warning: "状況はさらに悪くなっており、レベル3の警報が出されたと彼女は伝える。",
+    districtUpdate: "第8地区には追加の部隊が送られ、織物の生産はすべて停止した。"
+};
+
+scene.push(...Object.values(broadcast));
+
+// Footage from District 8
+const squareFootage = [
+    "They cut away from the woman to the main square in District 8.",
+    "I recognize it because I was there only last week.",
+    "屋根の上には、まだ私の顔が描かれた旗が風に揺れている。",
+    "その下では、人々が集まって大騒ぎになっている。"
+];
+
+scene.push(...squareFootage);
+
+// The situation in the square
+const crowdDetails = [
+    "The square's packed with screaming people, their faces hidden with rags and homemade masks, throwing bricks.",
+    "Buildings burn.",
+    "平和維持部隊は群衆に向けて発砲し、手当たりしだいに人々を殺している。",
+    "こんな光景は今まで見たことがないが、目の前で起きていることは一つしか考えられない。"
+];
+
+scene.push(...crowdDetails);
